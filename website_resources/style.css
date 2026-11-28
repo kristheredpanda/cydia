@@ -46,12 +46,17 @@ p {
     border: 1px solid #d1d1d6;
     border-radius: 8px;
     padding: 10px 8px;
-    font-family: monospace;
-    font-size: 11px;
-    color: #3a3a3c;
     margin: 14px auto 0;
     max-width: 100%;
     box-sizing: border-box;
     word-wrap: break-word;
-    overflow-wrap: break-word;
+}
+
+.url-box code {
+    font-family: monospace;
+    font-size: 11px;
+    color: #3a3a3c;
+    -webkit-user-select: text;
+    user-select: text;
+    display: inline;
 }
