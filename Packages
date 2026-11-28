@@ -4,10 +4,10 @@ Architecture: iphoneos-arm
 Maintainer: Kris The Red Panda <kris@example.com>
 Depends: winterboard
 Filename: ./debs/com.kristheredpanda.flatpanda_1.0_iphoneos-arm.deb
-Size: 58670
-MD5sum: d7762e42b069af97e16f0ea6c5c01ed1
-SHA1: 7f09190335b1e2a035ca9843984330f3777b78b0
-SHA256: 7da8ea2073f39f05c8f366534284c2c05b3d4d7e4f33b189344573d638c6d0d9
+Size: 58700
+MD5sum: 482917b5af9aee111f7061b5809a56f8
+SHA1: 02174d004aa25834720d8b51ad4e069e1342ec41
+SHA256: 156caab5d5ab07563042e0ec79d48238c1353e50d69aa034095ff53bf0bc0647
 Section: Themes (SpringBoard)
 Description: Lightweight flat icon theme for iOS 6.1.6
 Author: Kris The Red Panda <kris@example.com>
